@@ -1,0 +1,33 @@
+**English**
+
+- [Language selection](Home)
+- [English guide](Home-en)
+- [Installation](Installation)
+- [First run setup](First-run-setup)
+- [Everyday use](Everyday-use)
+- [Working calendar](Working-calendar)
+- [Cross device sync](Cross-device-sync)
+- [Updates](Updates)
+- [Security model](Security-model)
+- [Data location](Data-location)
+- [Troubleshooting](Troubleshooting)
+- [Building from source](Building-from-source)
+- [Local control](Local-control)
+- [Latest release](https://github.com/Aevorine/Aevistle/releases/latest)
+
+**中文**
+
+- [语言选择](Home)
+- [中文导航](中文导航)
+- [安装](安装)
+- [首次设置](首次设置)
+- [日常使用](日常使用)
+- [工作日历](工作日历)
+- [跨设备同步](跨设备同步)
+- [应用更新](应用更新)
+- [安全模型](安全模型)
+- [数据位置](数据位置)
+- [常见问题](常见问题)
+- [从源码构建](从源码构建)
+- [本地控制接口](本地控制接口)
+- [最新版本](https://github.com/Aevorine/Aevistle/releases/latest)
