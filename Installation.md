@@ -1,5 +1,7 @@
 # Installation
 
+English | [简体中文](Installation-zh-CN)
+
 Download the current release from https://github.com/Aevorine/Aevistle/releases/latest.
 
 Windows: choose the x64 setup installer or portable executable. Android: choose the APK and permit installation from the source you trust. Compare SHA-256 checksums with SHA256SUMS.txt; verify its GPG signature and the public-key fingerprint documented in [SECURITY.md](https://github.com/Aevorine/Aevistle/blob/main/SECURITY.md). Desktop updates verify the Ed25519 manifest signature.
